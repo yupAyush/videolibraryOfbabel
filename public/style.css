@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;color:#141414;background:white;text-align:center;font:19px/1.5 Georgia,'Times New Roman',serif}
+main{width:min(94%,760px);margin:auto;padding:5vh 0}
+body.home main{padding-top:max(7vh,calc(43vh - 253px))}
+a,.link{color:inherit;text-underline-offset:4px}
+header a,nav a{text-decoration:none}
+#mark{display:block;width:78px;margin:auto;fill:currentColor}
+.home #mark{width:min(68vw,36vh,322px)}
+h1,h2{font-weight:400;line-height:1.12}
+h1{font-size:clamp(28px,6vw,46px);letter-spacing:-.035em;margin:14px 0 26px}
+.home h1{font-size:clamp(31px,8.3vw,68px);margin:clamp(20px,4vh,42px) 0 32px}
+h1 i{font-size:.76em}
+nav{width:min(100%,545px);margin:auto;display:flex;align-items:center;border-block:1px solid;padding:12px 0;font-size:clamp(17px,4.7vw,23px)}
+nav a{flex:1;position:relative}
+nav a+a:before{content:'';width:4px;height:4px;background:currentColor;position:absolute;left:-2px;top:46%;transform:rotate(45deg)}
+nav a:hover,nav a.active,.link{text-decoration:underline}
+section{margin:32px auto 0;max-width:544px}
+#home{font-size:clamp(16px,4vw,21px);font-style:italic;margin-top:40px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:10px;font-style:normal;font-size:23px;margin:28px auto}
+.ornament:before,.ornament:after{content:'';width:42px;border-top:1px solid}
+#about p{text-align:left}
+button,.button{display:inline-block;border:1px solid;background:white;color:inherit;font:inherit;font-size:17px;padding:5px 12px;margin:4px 0;border-radius:0}
+button,.button,.link,input{cursor:pointer}
+button:enabled:hover,.button:hover{color:white;background:#111}
+.file{position:absolute;opacity:0;width:1px;height:1px}
+label:has(+input:focus-visible){outline:2px solid}
+textarea{width:100%;padding:12px;border:1px solid;font:14px monospace;resize:vertical}
+canvas{display:block;width:100%;image-rendering:pixelated;background:black}
+.controls{display:flex;align-items:center;gap:12px;margin:8px auto;font-size:16px}
+#seek{flex:1;min-width:0;accent-color:black}
+#play{width:72px}
+#place{font-size:21px}
+p{overflow-wrap:anywhere}
+#status{font-style:italic}
+[hidden]{display:none!important}

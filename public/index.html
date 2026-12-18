@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Library of Babel</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/decoder.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<main>
+<header>
+<a href="#" aria-label="Home"><svg id="mark" viewBox="-160 -160 320 320" aria-hidden="true"></svg></a>
+<h1><a href="#">Video Library <i>of</i> Babel</a></h1>
+</header>
+<nav aria-label="Library"><a href="#browse">Browse</a><a href="#search">Search</a><a href="#random">Random</a><a href="#about">About</a></nav>
+<section id="home">
+<p>Every moving image that was, is, or ever will be.</p>
+<div class="ornament" aria-hidden="true">✧</div>
+</section>
+<section hidden id="search">
+<h2>Search by video</h2>
+<label class="button" for="upload">Choose video</label><input class="file" id="upload" type="file" accept="video/*">
+<p id="filename"></p>
+<small>Processed on your device · 128 MiB maximum<br>First 30 seconds · 96 × 54 · 8 fps · Silent</small>
+<p><button hidden id="exact">Save exact file address</button></p>
+</section>
+<section hidden id="browse">
+<h2>Browse by location</h2>
+<form id="lookup">
+<textarea id="address" rows="4" aria-label="Full location" placeholder="Paste a film or frame location" required maxlength="1660000" spellcheck="false"></textarea>
+<button>Open location</button> or <label class="link" for="load">Choose address file</label><input class="file" type="file" id="load">
+</form>
+</section>
+<section hidden id="about">
+<h2>About the library</h2>
+<p>Imagine a library with a place for every possible film, even those no camera ever saw. A place in the library says nothing about whether an event happened.</p>
+<p>Search reads the video in your browser. Your file never leaves your device. Each grayscale frame becomes a number through a reversible shuffle. Reading those numbers in order gives the film’s location. Random opens a second of visual noise, the most common sight here.</p>
+<p>Keep the full location. The wall, shelf and book describe only part of it. Anyone with the location can recover the images. Different browsers may sample slightly different pixels.</p>
+<p>For the original bytes, save an exact file address during Search. Open that file in Browse to recover the original locally. An address can be as large as the film itself.</p>
+<p>Inspired by <a href="https://libraryofbabel.info/">the Library of Babel</a>.</p>
+</section>
+<section hidden id="film">
+<h2 id="place"></h2>
+<canvas width="96" height="54" aria-label="Film viewer"></canvas>
+<div class="controls"><button id="play">Play</button><input type="range" id="seek" min="0" value="0" aria-label="Frame"><output id="count"></output></div>
+<p><button id="copy">Copy location</button> <button id="save">Save location</button> <button id="frame">Save frame address</button></p>
+<button hidden id="original">Save exact file address</button>
+</section>
+<p role="status" id="status"></p>
+</main>
+</body>
+</html>

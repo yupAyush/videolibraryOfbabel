@@ -1,0 +1,25 @@
+[Unit]
+Description=Video Library of Babel
+After=network.target
+
+[Service]
+DynamicUser=yes
+ExecStart=/usr/local/bin/video-babel
+Environment=PORT=8080
+Restart=on-failure
+TimeoutStopSec=80
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+PrivateTmp=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+MemoryMax=1G
+TasksMax=96
+LimitCORE=0
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+[Install]
+WantedBy=multi-user.target

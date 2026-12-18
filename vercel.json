@@ -1,0 +1,13 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "headers": [{
+    "source": "/(.*)",
+    "headers": [
+      {"key":"Content-Security-Policy","value":"default-src 'self'; media-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"},
+      {"key":"X-Content-Type-Options","value":"nosniff"},
+      {"key":"Referrer-Policy","value":"no-referrer"}
+    ]
+  }]
+}
